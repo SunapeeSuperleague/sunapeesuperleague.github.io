@@ -16,7 +16,7 @@
     "start_event": 1,
     "stop_event": 38,
     "trades": "y",
-    "transaction_mode": "free-agency",
+    "transaction_mode": "waivers",
     "variety": "x",
     "drafts": [
       {
@@ -114,7 +114,7 @@
   ],
   "standings": [
     {
-      "event_total": 38,
+      "event_total": 0,
       "last_rank": 1,
       "league_entry": 126019,
       "rank": 1,
@@ -122,7 +122,7 @@
       "total": 609
     },
     {
-      "event_total": 42,
+      "event_total": 0,
       "last_rank": 2,
       "league_entry": 126065,
       "rank": 2,
@@ -130,7 +130,7 @@
       "total": 578
     },
     {
-      "event_total": 25,
+      "event_total": 0,
       "last_rank": 3,
       "league_entry": 126363,
       "rank": 3,
@@ -138,15 +138,15 @@
       "total": 500
     },
     {
-      "event_total": 32,
+      "event_total": 5,
       "last_rank": 4,
       "league_entry": 126114,
       "rank": 4,
       "rank_sort": 4,
-      "total": 484
+      "total": 489
     },
     {
-      "event_total": 42,
+      "event_total": 0,
       "last_rank": 5,
       "league_entry": 126134,
       "rank": 5,
@@ -154,20 +154,20 @@
       "total": 465
     },
     {
-      "event_total": 43,
+      "event_total": 2,
       "last_rank": 6,
       "league_entry": 126097,
       "rank": 6,
       "rank_sort": 6,
-      "total": 460
+      "total": 462
     },
     {
-      "event_total": 30,
+      "event_total": 13,
       "last_rank": 7,
       "league_entry": 126103,
       "rank": 7,
       "rank_sort": 7,
-      "total": 443
+      "total": 456
     }
   ]
 }
