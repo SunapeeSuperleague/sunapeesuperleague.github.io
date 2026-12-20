@@ -49,7 +49,7 @@
       "player_first_name": "Chris",
       "player_last_name": "Cockerill",
       "short_name": "CC",
-      "waiver_pick": 7
+      "waiver_pick": 6
     },
     {
       "entry_id": 125547,
@@ -59,7 +59,7 @@
       "player_first_name": "Corey",
       "player_last_name": "Smith",
       "short_name": "CS",
-      "waiver_pick": 6
+      "waiver_pick": 7
     },
     {
       "entry_id": 125579,
@@ -114,60 +114,60 @@
   ],
   "standings": [
     {
-      "event_total": 39,
-      "last_rank": 1,
-      "league_entry": 126019,
-      "rank": 1,
-      "rank_sort": 1,
-      "total": 778
-    },
-    {
-      "event_total": 29,
+      "event_total": 49,
       "last_rank": 2,
       "league_entry": 126065,
-      "rank": 2,
-      "rank_sort": 2,
-      "total": 764
+      "rank": 1,
+      "rank_sort": 1,
+      "total": 784
     },
     {
-      "event_total": 21,
+      "event_total": 42,
+      "last_rank": 1,
+      "league_entry": 126019,
+      "rank": 2,
+      "rank_sort": 2,
+      "total": 781
+    },
+    {
+      "event_total": 55,
       "last_rank": 3,
       "league_entry": 126363,
       "rank": 3,
       "rank_sort": 3,
-      "total": 642
+      "total": 676
     },
     {
-      "event_total": 12,
+      "event_total": 30,
       "last_rank": 4,
       "league_entry": 126114,
       "rank": 4,
       "rank_sort": 4,
-      "total": 620
+      "total": 638
     },
     {
-      "event_total": 13,
+      "event_total": 43,
       "last_rank": 5,
       "league_entry": 126134,
       "rank": 5,
       "rank_sort": 5,
-      "total": 595
+      "total": 625
     },
     {
-      "event_total": 19,
+      "event_total": 25,
       "last_rank": 6,
       "league_entry": 126097,
       "rank": 6,
       "rank_sort": 6,
-      "total": 591
+      "total": 597
     },
     {
-      "event_total": 14,
+      "event_total": 25,
       "last_rank": 7,
       "league_entry": 126103,
       "rank": 7,
       "rank_sort": 7,
-      "total": 581
+      "total": 592
     }
   ]
 }
