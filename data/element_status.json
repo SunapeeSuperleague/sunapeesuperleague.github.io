@@ -1921,6 +1921,12 @@
       "status": "a"
     },
     {
+      "element": 61,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
       "element": 573,
       "in_accepted_trade": false,
       "owner": null,
@@ -2084,6 +2090,12 @@
     },
     {
       "element": 141,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
+      "element": 129,
       "in_accepted_trade": false,
       "owner": null,
       "status": "a"
@@ -3473,18 +3485,6 @@
       "in_accepted_trade": false,
       "owner": null,
       "status": "a"
-    },
-    {
-      "element": 61,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
-      "element": 129,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
     },
     {
       "element": 229,
