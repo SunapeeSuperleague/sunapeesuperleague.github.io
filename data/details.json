@@ -114,60 +114,60 @@
   ],
   "standings": [
     {
-      "event_total": 0,
+      "event_total": 29,
       "last_rank": 1,
       "league_entry": 126065,
       "rank": 1,
       "rank_sort": 1,
-      "total": 836
+      "total": 865
     },
     {
-      "event_total": 0,
+      "event_total": 27,
       "last_rank": 1,
       "league_entry": 126019,
-      "rank": 1,
+      "rank": 2,
       "rank_sort": 2,
-      "total": 836
+      "total": 863
     },
     {
-      "event_total": 0,
+      "event_total": 14,
       "last_rank": 3,
       "league_entry": 126363,
       "rank": 3,
       "rank_sort": 3,
-      "total": 716
+      "total": 730
     },
     {
-      "event_total": 0,
+      "event_total": 2,
       "last_rank": 4,
       "league_entry": 126114,
       "rank": 4,
       "rank_sort": 4,
-      "total": 672
+      "total": 674
     },
     {
-      "event_total": 0,
+      "event_total": 6,
       "last_rank": 5,
       "league_entry": 126134,
       "rank": 5,
       "rank_sort": 5,
-      "total": 667
+      "total": 673
     },
     {
-      "event_total": 0,
+      "event_total": 22,
       "last_rank": 6,
       "league_entry": 126097,
       "rank": 6,
       "rank_sort": 6,
-      "total": 638
+      "total": 660
     },
     {
-      "event_total": 0,
+      "event_total": 13,
       "last_rank": 7,
       "league_entry": 126103,
       "rank": 7,
       "rank_sort": 7,
-      "total": 632
+      "total": 645
     }
   ]
 }
