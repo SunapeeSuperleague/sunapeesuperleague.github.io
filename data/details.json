@@ -4,7 +4,7 @@
     "closed": true,
     "draft_dt": "2027-01-02T19:30:00Z",
     "draft_pick_time_limit": 90,
-    "draft_status": "pre",
+    "draft_status": "post",
     "draft_tz_show": "America/New_York",
     "id": 24629,
     "ko_rounds": 0,
@@ -16,7 +16,7 @@
     "start_event": 1,
     "stop_event": 38,
     "trades": "y",
-    "transaction_mode": "not-drafted",
+    "transaction_mode": "waivers",
     "variety": "x",
     "drafts": [
       {
@@ -30,8 +30,8 @@
       },
       {
         "id": 26199,
-        "draft_started": false,
-        "draft_completed": null,
+        "draft_started": true,
+        "draft_completed": "2027-01-02T19:42:31.795541Z",
         "draft_dt": "2027-01-02T19:30:00Z",
         "event": 20,
         "league": 24629,
