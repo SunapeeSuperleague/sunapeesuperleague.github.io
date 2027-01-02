@@ -114,20 +114,20 @@
   ],
   "standings": [
     {
-      "event_total": 0,
+      "event_total": 18,
       "last_rank": 1,
       "league_entry": 126065,
       "rank": 1,
       "rank_sort": 1,
-      "total": 892
+      "total": 910
     },
     {
-      "event_total": 0,
+      "event_total": 6,
       "last_rank": 2,
       "league_entry": 126019,
       "rank": 2,
       "rank_sort": 2,
-      "total": 888
+      "total": 894
     },
     {
       "event_total": 0,
@@ -162,12 +162,12 @@
       "total": 687
     },
     {
-      "event_total": 0,
+      "event_total": 3,
       "last_rank": 7,
       "league_entry": 126103,
       "rank": 7,
       "rank_sort": 7,
-      "total": 673
+      "total": 676
     }
   ]
 }
